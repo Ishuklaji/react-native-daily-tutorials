@@ -1,4 +1,4 @@
-# Day 01: What is React Native? Setup and your first app
+# Day 1: What is React Native? Setup and your first app
 
 ## What is React Native?
 
@@ -60,4 +60,4 @@ What's happening:
 2. Add a "Reset" button that sets the count back to 0.
 3. Change the background color when the count is above 5.
 
-**Tomorrow (Day 02):** JSX and core components: View, Text, Image.
+**Tomorrow (Day 2):** Tour of Expo Go, dev menu, Fast Refresh and basic debugging.

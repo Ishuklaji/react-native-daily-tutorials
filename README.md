@@ -1,8 +1,8 @@
 # React Native Daily Tutorials 📱
 
-Learn React Native step by step, from your first component to shipping on the app stores, with **one new lesson every day**.
+Learn React Native step by step, from your first component to shipping on the app stores, with **one new lesson every day for 365 days**.
 
-- 📚 Full plan: [CURRICULUM.md](CURRICULUM.md)
+- 📚 Full 365-day plan: [CURRICULUM.md](CURRICULUM.md)
 - 🗂️ Lessons: [`lessons/`](lessons)
 
 ## How to use
@@ -20,4 +20,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 
 | Day | Lesson |
 |---|---|
-| 01 | [What is React Native? Setup and first app](lessons/day-01-introduction-and-setup) |
+| 1 | [What is React Native? Setup and first app](lessons/day-001-introduction-and-setup) |
