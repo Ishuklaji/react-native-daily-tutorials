@@ -21,3 +21,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | Day | Lesson |
 |---|---|
 | 1 | [What is React Native? Setup and first app](lessons/day-001-introduction-and-setup) |
+| 2 | [Tour of Expo Go, dev menu, Fast Refresh and basic debugging](lessons/day-002-expo-go-dev-menu-and-debugging) |
