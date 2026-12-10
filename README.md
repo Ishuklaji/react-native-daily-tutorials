@@ -23,3 +23,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 1 | [What is React Native? Setup and first app](lessons/day-001-introduction-and-setup) |
 | 2 | [Tour of Expo Go, dev menu, Fast Refresh and basic debugging](lessons/day-002-expo-go-dev-menu-and-debugging) |
 | 3 | [Modern JS: let/const, arrow functions, template literals](lessons/day-003-let-const-arrow-functions-template-literals) |
+| 4 | [Modern JS: destructuring, spread and rest](lessons/day-004-destructuring-spread-and-rest) |
