@@ -24,3 +24,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 2 | [Tour of Expo Go, dev menu, Fast Refresh and basic debugging](lessons/day-002-expo-go-dev-menu-and-debugging) |
 | 3 | [Modern JS: let/const, arrow functions, template literals](lessons/day-003-let-const-arrow-functions-template-literals) |
 | 4 | [Modern JS: destructuring, spread and rest](lessons/day-004-destructuring-spread-and-rest) |
+| 5 | [Modern JS: array methods map, filter, reduce](lessons/day-005-array-methods-map-filter-reduce) |
