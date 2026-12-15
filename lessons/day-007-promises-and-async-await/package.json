@@ -1,0 +1,6 @@
+{
+  "name": "day-007-promises-and-async-await",
+  "private": true,
+  "type": "module",
+  "description": "Tells Node to treat .js files in this folder as ES modules (import/export). Not needed in Expo apps."
+}
