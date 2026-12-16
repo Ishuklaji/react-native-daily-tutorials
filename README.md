@@ -27,3 +27,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 5 | [Modern JS: array methods map, filter, reduce](lessons/day-005-array-methods-map-filter-reduce) |
 | 6 | [Modern JS: modules, import and export](lessons/day-006-modules-import-export) |
 | 7 | [Modern JS: promises and async/await](lessons/day-007-promises-and-async-await) |
+| 8 | [React basics: components and JSX rules](lessons/day-008-components-and-jsx-rules) |
