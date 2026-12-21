@@ -30,3 +30,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 8 | [React basics: components and JSX rules](lessons/day-008-components-and-jsx-rules) |
 | 9 | [JSX expressions and conditional rendering](lessons/day-009-jsx-expressions-and-conditional-rendering) |
 | 10 | [Rendering lists with map and keys](lessons/day-010-rendering-lists-with-map-and-keys) |
+| 11 | [Core components: View and Text](lessons/day-011-core-components-view-and-text) |
