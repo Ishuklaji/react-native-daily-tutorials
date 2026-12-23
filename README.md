@@ -32,3 +32,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 10 | [Rendering lists with map and keys](lessons/day-010-rendering-lists-with-map-and-keys) |
 | 11 | [Core components: View and Text](lessons/day-011-core-components-view-and-text) |
 | 12 | [Image component: local and remote images](lessons/day-012-image-component-local-and-remote-images) |
+| 13 | [ImageBackground and resizeMode](lessons/day-013-imagebackground-and-resizemode) |
