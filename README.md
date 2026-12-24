@@ -33,3 +33,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 11 | [Core components: View and Text](lessons/day-011-core-components-view-and-text) |
 | 12 | [Image component: local and remote images](lessons/day-012-image-component-local-and-remote-images) |
 | 13 | [ImageBackground and resizeMode](lessons/day-013-imagebackground-and-resizemode) |
+| 14 | [StyleSheet basics](lessons/day-014-stylesheet-basics) |
