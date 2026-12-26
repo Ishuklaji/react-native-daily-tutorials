@@ -35,3 +35,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 13 | [ImageBackground and resizeMode](lessons/day-013-imagebackground-and-resizemode) |
 | 14 | [StyleSheet basics](lessons/day-014-stylesheet-basics) |
 | 15 | [Colors, units and dimensions](lessons/day-015-colors-units-and-dimensions) |
+| 16 | [Flexbox: flexDirection and flex](lessons/day-016-flexbox-flexdirection-and-flex) |
