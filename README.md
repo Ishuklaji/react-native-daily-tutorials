@@ -37,3 +37,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 15 | [Colors, units and dimensions](lessons/day-015-colors-units-and-dimensions) |
 | 16 | [Flexbox: flexDirection and flex](lessons/day-016-flexbox-flexdirection-and-flex) |
 | 17 | [Flexbox: justifyContent and alignItems](lessons/day-017-flexbox-justifycontent-and-alignitems) |
+| 18 | [Flexbox: flexWrap, alignSelf and gap](lessons/day-018-flexbox-flexwrap-alignself-and-gap) |
