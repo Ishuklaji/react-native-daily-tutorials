@@ -40,3 +40,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 18 | [Flexbox: flexWrap, alignSelf and gap](lessons/day-018-flexbox-flexwrap-alignself-and-gap) |
 | 19 | [Positioning: absolute, relative and zIndex](lessons/day-019-positioning-absolute-relative-and-zindex) |
 | 20 | [Borders, shadows and elevation](lessons/day-020-borders-shadows-and-elevation) |
+| 21 | [Typography and custom fonts with expo-font](lessons/day-021-typography-and-custom-fonts-with-expo-font) |
