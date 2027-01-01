@@ -41,3 +41,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 19 | [Positioning: absolute, relative and zIndex](lessons/day-019-positioning-absolute-relative-and-zindex) |
 | 20 | [Borders, shadows and elevation](lessons/day-020-borders-shadows-and-elevation) |
 | 21 | [Typography and custom fonts with expo-font](lessons/day-021-typography-and-custom-fonts-with-expo-font) |
+| 22 | [Props: passing data to components](lessons/day-022-props-passing-data-to-components) |
