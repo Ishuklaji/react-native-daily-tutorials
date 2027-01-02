@@ -42,3 +42,4 @@ Learn React Native step by step, from your first component to shipping on the ap
 | 20 | [Borders, shadows and elevation](lessons/day-020-borders-shadows-and-elevation) |
 | 21 | [Typography and custom fonts with expo-font](lessons/day-021-typography-and-custom-fonts-with-expo-font) |
 | 22 | [Props: passing data to components](lessons/day-022-props-passing-data-to-components) |
+| 23 | [The children prop and composition](lessons/day-023-the-children-prop-and-composition) |
